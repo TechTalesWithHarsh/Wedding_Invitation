@@ -52,7 +52,7 @@
     return "<div class=\"ev" + (_0x3887a6 ? " big" : "") + "\"><div class=\"d\">" + _0x37dcbf + "</div><div class=\"n\">" + _0x12defd + "</div><div class=\"v\">" + _0x82236a + "</div>" + (_0x2e8e8e ? "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"" + _0x2e8e8e + "\">Direction</a>" : "") + "</div>";
   }
   var _0x232133 = _0x19cd8e("#r");
-  _0x232133.innerHTML = "<div class=\"door dl\"></div><div class=\"door dr\"></div><div class=\"gate\"><div class=\"om\">ॐ</div><h2 class=\"hd\">Shree Ganeshaya Namah</h2><div class=\"line gl2\"></div><p class=\"small inv\">You are warmly invited</p><button class=\"btn\" id=\"go\">ॐ Open Invitation</button></div><div id=\"pg\" class=\"gone\"><section class=\"sec s0\"><div class=\"mand\">" + _0x47c608() + "</div><span class=\"dy\" style=\"left:8%;top:12%\">🪔</span><span class=\"dy\" style=\"right:8%;top:12%;animation-delay:.8s\">🪔</span><div class=\"wrap\"><div class=\"om2\">ॐ</div><div class=\"gn hd\">SHREE GANESHAYA NAMAH</div><p class=\"sub\">Together with their families, invite you to the wedding of</p><h1 class=\"names\" style=\"margin-top:14px\">ATIPRIYA</h1><div class=\"weds hd\">WEDS</div><h1 class=\"names\">VED PRAKASH</h1>" + _0x37a23c("waist") + "<p class=\"sub gold\">Monday, 18 January 2027</p></div></section><section class=\"sec s1\">" + _0x4b239e(_0x47c344.bride) + "</section><section class=\"sec s2\">" + _0x4b239e(_0x47c344.groom) + "</section><section class=\"sec s3\"><div class=\"wrap rv\"><h2 class=\"ttl\">Vaivahik Karyakram</h2><div class=\"line\"></div>" + _0x4a6bfd("Saturday, 16 January 2027", "Haldi &amp; Mehndi Rasm", "At Home") + _0x4a6bfd("Sunday, 17 January 2027", "Lava Bhujai &amp; Matkor", "At Home") + _0x4a6bfd("Monday, 18 January 2027", "Shubh Vivah", "with Shubh Aagman<br>at Adan Vatika Banquet Hall", 1, "https://maps.app.goo.gl/TLu34f14ovCYu5Zd6") + "</div></section><section class=\"sec s4\"><span class=\"dy\" style=\"left:10%;bottom:16%\">🪔</span><span class=\"dy\" style=\"right:10%;bottom:16%;animation-delay:1s\">🪔</span><div class=\"wrap rv\"><h2 class=\"ttl\">Your presence is our blessing</h2><div class=\"line\"></div>" + _0x37a23c("shoulder") + "<div class=\"card\" style=\"margin-top:14px\"><div class=\"nm\">Adan Vatika Banquet Hall</div><p class=\"small\">Monday, 18 January 2027</p><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://maps.app.goo.gl/TLu34f14ovCYu5Zd6\">Direction</a></div></div></section><div class=\"foot hd\">ATIPRIYA &amp; VED PRAKASH<br><span style=\"font-family:Lora,serif;letter-spacing:0;font-size:14px;opacity:.8\">With best compliments of both families</span></div></div><div class=\"ctl gone\" id=\"ct\"><button id=\"au\" title=\"Auto scroll\">⏸</button><button id=\"mu\" title=\"Music\">♫</button></div>";
+  _0x232133.innerHTML = "<div class=\"door dl\"></div><div class=\"door dr\"></div><div class=\"gate\"><div class=\"om\">ॐ</div><h2 class=\"hd\">Shree Ganeshaya Namah</h2><div class=\"line gl2\"></div><p class=\"small inv\">You are warmly invited</p><button class=\"btn\" id=\"go\">ॐ Open Invitation</button></div><div id=\"pg\" class=\"gone\"><section class=\"sec s0\"><div class=\"mand\">" + _0x47c608() + "</div><span class=\"dy\" style=\"left:8%;top:12%\">🪔</span><span class=\"dy\" style=\"right:8%;top:12%;animation-delay:.8s\">🪔</span><div class=\"wrap\"><div class=\"om2\">ॐ</div><div class=\"gn hd\">SHREE GANESHAYA NAMAH</div><p class=\"sub\">Together with their families, invite you to the wedding of</p><h1 class=\"names\" style=\"margin-top:14px\">ATIPRIYA</h1><div class=\"weds hd\">WEDS</div><h1 class=\"names\">VED PRAKASH</h1>" + _0x37a23c("waist") + "<p class=\"sub gold\">Monday, 18 January 2027</p></div></section><section class=\"sec s1\">" + _0x4b239e(_0x47c344.bride) + "</section><section class=\"sec s2\">" + _0x4b239e(_0x47c344.groom) + "</section><section class=\"sec s3\"><div class=\"wrap rv\"><h2 class=\"ttl\">Vaivahik Karyakram</h2><div class=\"line\"></div>" + _0x4a6bfd("Saturday, 16 January 2027", "Haldi &amp; Mehndi Rasm", "At Home") + _0x4a6bfd("Sunday, 17 January 2027", "Lava Bhujai &amp; Matkor", "At Home") + _0x4a6bfd("Monday, 18 January 2027 (Night)", "Shubh Vivah", "with Shubh Aagman<br>at Adan Vatika Banquet Hall", 1, "https://maps.app.goo.gl/TLu34f14ovCYu5Zd6") + "</div></section><section class=\"sec s4\"><span class=\"dy\" style=\"left:10%;bottom:16%\">🪔</span><span class=\"dy\" style=\"right:10%;bottom:16%;animation-delay:1s\">🪔</span><div class=\"wrap rv\"><h2 class=\"ttl\">Your presence is our blessing</h2><div class=\"line\"></div>" + _0x37a23c("shoulder") + "<div class=\"card\" style=\"margin-top:14px\"><div class=\"nm\">Adan Vatika Banquet Hall</div><p class=\"small\">Monday, 18 January 2027</p><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://maps.app.goo.gl/TLu34f14ovCYu5Zd6\">Direction</a></div></div></section><div class=\"foot hd\">ATIPRIYA &amp; VED PRAKASH<br><span style=\"font-family:Lora,serif;letter-spacing:0;font-size:14px;opacity:.8\">With best compliments of both families</span></div></div><div class=\"ctl gone\" id=\"ct\"><button id=\"au\" title=\"Auto scroll\">⏸</button><button id=\"mu\" title=\"Music\">♫</button></div>";
   function _0x2a892c() {
     var _0x1d34a7 = "<svg viewBox=\"-14 -14 28 28\">";
     var _0x26ffdd;
@@ -237,10 +237,36 @@
   document.querySelectorAll(".rv").forEach(function (_0x25e2a5) {
     _0x3c0929.observe(_0x25e2a5);
   });
+  // ===== Har page ek hi screen me poora dikhe: lamba ho to apne aap chhota kar do =====
+  function fitSections() {
+    document.querySelectorAll(".sec").forEach(function (sec) {
+      var w = sec.querySelector(".wrap");
+      if (!w) {
+        return;
+      }
+      w.style.zoom = 1;
+      for (var k = 0; k < 8; k++) {
+        var sh = sec.getBoundingClientRect().height;
+        if (sh <= innerHeight + 1) {
+          break;
+        }
+        var wh = w.getBoundingClientRect().height;
+        var pad = sh - wh;
+        var z = parseFloat(w.style.zoom) * Math.max(0.3, (innerHeight - pad - 10) / wh);
+        w.style.zoom = z;
+      }
+    });
+  }
+  addEventListener("resize", fitSections);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(fitSections);
+  }
   _0x19cd8e("#go").onclick = function () {
     _0x232133.classList.add("open");
     _0x19cd8e("#pg").classList.remove("gone");
     _0x19cd8e("#ct").classList.remove("gone");
+    fitSections();
+    setTimeout(fitSections, 400);
     _0x559c5f();
     scrollTo(0, 0);
     setTimeout(function () {
