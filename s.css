@@ -38,3 +38,7 @@
 .gate .inv{font-size:clamp(22px,6vw,36px);color:var(--gl);opacity:1;letter-spacing:.06em;font-style:italic;text-shadow:0 0 16px rgba(242,138,29,.7);margin-bottom:6px}
 .gate .btn{font-size:clamp(20px,5vw,28px);padding:clamp(16px,2.4vh,22px) clamp(40px,9vw,64px);margin-top:26px;border:2px solid #ffe08a;box-shadow:0 0 30px rgba(255,190,70,.75),0 8px 26px rgba(0,0,0,.4)}
 .dl:after,.dr:after{top:88%;width:52px;height:52px;margin-top:-26px}
+/* Gate heading: kinare (S aur h) kat na jayein - solid colour, thoda chhota size */
+.gate h2{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#ffe9b0!important;-webkit-text-fill-color:#ffe9b0!important;animation:none!important;font-size:clamp(30px,8.8vw,68px)!important;letter-spacing:.05em!important;padding:0 .3em!important;width:100%;max-width:100%;overflow:visible;text-shadow:0 0 18px rgba(242,138,29,.9),0 0 36px rgba(242,138,29,.5),0 2px 0 #3a0a10;filter:none!important}
+.gate .om{padding:0 .2em;overflow:visible}
+.gate .btn{white-space:nowrap;font-size:clamp(17px,4.6vw,28px)!important;padding-left:clamp(24px,7vw,64px)!important;padding-right:clamp(24px,7vw,64px)!important}
