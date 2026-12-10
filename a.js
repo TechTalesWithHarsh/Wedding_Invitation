@@ -164,18 +164,13 @@
     }
     var el = list[idx];
     var t = secTop(el);
+    var extra = el.offsetHeight - innerHeight;
+    if (extra > 12) {
+      // agar kabhi page screen se lamba ho to seedha neeche tak ek hi baar me le jao
+      t = t + extra;
+    }
     glide(t, Math.abs(t - scrollY) < 4 ? 0 : SCROLL_MS, function () {
-      var extra = el.offsetHeight - innerHeight;
-      if (extra > 12) {
-        // chhoti screen par page lamba ho to neeche tak bhi dikhao
-        timerId = setTimeout(function () {
-          glide(t + extra, 1400, function () {
-            timerId = setTimeout(nextSection, DWELL);
-          });
-        }, DWELL * 0.6);
-      } else {
-        timerId = setTimeout(nextSection, DWELL);
-      }
+      timerId = setTimeout(nextSection, DWELL);
     });
   }
   function nextSection() {
