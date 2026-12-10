@@ -42,3 +42,11 @@
 .gate h2{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#ffe9b0!important;-webkit-text-fill-color:#ffe9b0!important;animation:none!important;font-size:clamp(30px,8.8vw,68px)!important;letter-spacing:.05em!important;padding:0 .3em!important;width:100%;max-width:100%;overflow:visible;text-shadow:0 0 18px rgba(242,138,29,.9),0 0 36px rgba(242,138,29,.5),0 2px 0 #3a0a10;filter:none!important}
 .gate .om{padding:0 .2em;overflow:visible}
 .gate .btn{white-space:nowrap;font-size:clamp(17px,4.6vw,28px)!important;padding-left:clamp(24px,7vw,64px)!important;padding-right:clamp(24px,7vw,64px)!important}
+/* Pehle page ke diye heading ke upar na aayein - kone me upar */
+.s0 .dy[style*="left"]{left:3%!important;top:1.5%!important}
+.s0 .dy[style*="right"]{right:3%!important;left:auto!important;top:1.5%!important}
+.s0 .gn{letter-spacing:.14em;padding:0 4px}
+/* Pause aur music buttons hata diye */
+.ctl{display:none!important}
+.s4 .dy[style*="left"]{left:4%!important;bottom:3%!important}
+.s4 .dy[style*="right"]{right:4%!important;left:auto!important;bottom:3%!important}
