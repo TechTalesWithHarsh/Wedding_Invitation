@@ -31,13 +31,13 @@
     bride: {
       h: "Bride’s Family",
       n: "Ayushmati ATIPRIYA",
-      l: [["Granddaughter of", "Late Smt. Bhula Devi<br>&amp; Late Shri Mohan Prasad Singh"], ["Daughter of", "Smt. Renu Devi<br>&amp; Subedar Majar Hajari Prasad Singh (Retd.)<br>Corps of Signals (Army)"]],
+      l: [["Granddaughter of", "Late Smt. Bhula Devi<br>&amp; Late Shri Mohan Prasad Singh"], ["Granddaughter of", "Smt. Savitri Devi<br>&amp; Late Shri Brahamdeo Prasad Singh"], ["Daughter of", "Smt. Renu Devi<br>&amp; Subedar Majar Hajari Prasad Singh (Retd.)<br>Corps of Signals (Army)"]],
       a: "Renu Niwas<br>Village - Khijri (Sirkhatoli)<br>P.O. &amp; P.S. Namkum<br>District Ranchi (Jharkhand)"
     },
     groom: {
       h: "Groom’s Family",
       n: "Chiranjeevi Ved Prakash",
-      l: [["Grandson of", "Late Smt. Shuvkiya Devi<br>&amp; Late Shri Chetan Mahto"], ["Son of", "Smt. Baijanti Devi<br>&amp; Shri Dhureshwar Ram Dangi"]],
+      l: [["Grandson of", "Late Smt. Shuvkiya Devi<br>&amp; Late Shri Chetan Mahto"], ["Grandson of", "Smt. Pako Devi<br>&amp; Shri Ishwari Mahto"], ["Son of", "Smt. Baijanti Devi<br>&amp; Shri Dhureshwar Ram Dangi"]],
       a: "Village, P.O. &amp; P.S. Ramgarh<br>District Ramgarh (Jharkhand)<br>Gola Road, Ramgarh Cantt, Bangali Tola<br>Near Manjhli Kali Mandir"
     }
   };
@@ -92,136 +92,25 @@
     _0x1bd0ac.style.animationDelay = -Math.random() * 14 + "s";
     document.body.appendChild(_0x1bd0ac);
   }
-  var _0x2cb4e7;
-  var _0x2a892c;
   var _0x4c6187 = false;
-  var _0x4bdee9;
-  var _0x525cdb = {
-    S: 261.63,
-    R: 293.66,
-    G: 329.63,
-    P: 392,
-    D: 440,
-    H: 523.25,
-    r: 587.33,
-    g: 659.25,
-    d: 220,
-    p: 196
-  };
-  var _0x476a65 = [["G", 1], ["R", 0.5], ["G", 0.5], ["P", 1], ["G", 1], ["D", 1.5], ["P", 0.5], ["G", 1], ["R", 0.5], ["S", 0.5], ["R", 1], ["G", 2], ["P", 1], ["D", 1], ["H", 1.5], ["D", 0.5], ["P", 1], ["G", 1], ["R", 0.5], ["G", 0.5], ["P", 2], ["G", 1], ["R", 1], ["S", 1], ["d", 1], ["S", 2]];
-  var _0x1cb6fa = 0.62;
-  var _0x5570eb = 0;
-  var _0x2e1650 = 0;
-  var _0x368116 = 0;
-  var _0x3bd8f5 = 0;
-  var _0x3e28a1 = 0;
-  function _0x101781(_0x24c989, _0x2e22c4, _0x52c17e, _0x4315a9, _0x313f3a) {
-    _0x24c989.gain.setValueAtTime(0, _0x2e22c4);
-    _0x24c989.gain.linearRampToValueAtTime(_0x313f3a, _0x2e22c4 + _0x52c17e);
-    _0x24c989.gain.exponentialRampToValueAtTime(0.0008, _0x2e22c4 + _0x4315a9);
-  }
-  function _0x5810a8(_0x1746b9, _0x11c214) {
-    var _0x13960f = _0x2cb4e7.createOscillator();
-    var _0x1a3617 = _0x2cb4e7.createBiquadFilter();
-    var _0x30f508 = _0x2cb4e7.createGain();
-    _0x13960f.type = "sawtooth";
-    _0x13960f.frequency.value = _0x1746b9;
-    _0x1a3617.type = "lowpass";
-    _0x1a3617.frequency.value = 900;
-    _0x13960f.connect(_0x1a3617);
-    _0x1a3617.connect(_0x30f508);
-    _0x30f508.connect(_0x2a892c);
-    _0x101781(_0x30f508, _0x11c214, 0.02, 3.2, 0.07);
-    _0x13960f.start(_0x11c214);
-    _0x13960f.stop(_0x11c214 + 3.3);
-  }
-  function _0x3d5297(_0x1dfe21, _0x983986, _0x356d82) {
-    var _0x36aa37 = _0x2cb4e7.createOscillator();
-    var _0x2d7e21 = _0x2cb4e7.createOscillator();
-    var _0x2e775 = _0x2cb4e7.createOscillator();
-    var _0x1a090b = _0x2cb4e7.createGain();
-    var _0x262d4b = _0x2cb4e7.createGain();
-    var _0x69ce5d = _0x2cb4e7.createGain();
-    _0x36aa37.type = "sine";
-    _0x2d7e21.type = "triangle";
-    _0x36aa37.frequency.value = _0x1dfe21;
-    _0x2d7e21.frequency.value = _0x1dfe21 * 2;
-    _0x2e775.frequency.value = 5.4;
-    _0x1a090b.gain.value = _0x1dfe21 * 0.012;
-    _0x2e775.connect(_0x1a090b);
-    _0x1a090b.connect(_0x36aa37.frequency);
-    _0x69ce5d.gain.value = 0.25;
-    _0x2d7e21.connect(_0x69ce5d);
-    _0x36aa37.connect(_0x262d4b);
-    _0x69ce5d.connect(_0x262d4b);
-    _0x262d4b.connect(_0x2a892c);
-    _0x262d4b.gain.setValueAtTime(0, _0x983986);
-    _0x262d4b.gain.linearRampToValueAtTime(0.2, _0x983986 + 0.09);
-    _0x262d4b.gain.setValueAtTime(0.2, _0x983986 + _0x356d82 * 0.75);
-    _0x262d4b.gain.linearRampToValueAtTime(0, _0x983986 + _0x356d82);
-    [_0x36aa37, _0x2d7e21, _0x2e775].forEach(function (_0x25f52e) {
-      _0x25f52e.start(_0x983986);
-      _0x25f52e.stop(_0x983986 + _0x356d82 + 0.05);
-    });
-  }
-  function _0x4e1d72(_0x4a5129, _0x5074d4) {
-    var _0x5acf6d = _0x2cb4e7.createOscillator();
-    var _0x486c2d = _0x2cb4e7.createGain();
-    _0x5acf6d.type = "sine";
-    _0x5acf6d.frequency.setValueAtTime(_0x5074d4 ? 160 : 110, _0x4a5129);
-    _0x5acf6d.frequency.exponentialRampToValueAtTime(_0x5074d4 ? 90 : 55, _0x4a5129 + 0.18);
-    _0x5acf6d.connect(_0x486c2d);
-    _0x486c2d.connect(_0x2a892c);
-    _0x101781(_0x486c2d, _0x4a5129, 0.005, _0x5074d4 ? 0.22 : 0.35, _0x5074d4 ? 0.16 : 0.3);
-    _0x5acf6d.start(_0x4a5129);
-    _0x5acf6d.stop(_0x4a5129 + 0.4);
-  }
-  function _0x31250d() {
-    var _0x553c5c = _0x2cb4e7.currentTime + 0.7;
-    while (_0x3bd8f5 < _0x553c5c) {
-      var _0x549ad1 = [_0x525cdb.p / 2, _0x525cdb.S / 2, _0x525cdb.S / 2, _0x525cdb.S / 2][_0x3e28a1 % 4];
-      _0x5810a8(_0x549ad1 * 2, _0x3bd8f5);
-      _0x3e28a1++;
-      _0x3bd8f5 += 1.15;
-    }
-    while (_0x2e1650 < _0x553c5c) {
-      var _0x3f2a59 = _0x476a65[_0x5570eb % _0x476a65.length];
-      var _0x52777c = _0x3f2a59[1] * _0x1cb6fa;
-      _0x3d5297(_0x525cdb[_0x3f2a59[0]], _0x2e1650, _0x52777c * 0.95);
-      _0x2e1650 += _0x52777c;
-      _0x5570eb++;
-    }
-    while (_0x368116 < _0x553c5c) {
-      var _0x47703a = Math.round(_0x368116 / (_0x1cb6fa / 2)) % 8;
-      if (_0x47703a === 0 || _0x47703a === 5) {
-        _0x4e1d72(_0x368116, 0);
-      } else if (_0x47703a === 2 || _0x47703a === 3 || _0x47703a === 6) {
-        _0x4e1d72(_0x368116, 1);
-      }
-      _0x368116 += _0x1cb6fa / 2;
-    }
-  }
+  var songEl;
   function _0x559c5f() {
-    if (!_0x2cb4e7) {
-      var _0xbae77e = window.AudioContext || window.webkitAudioContext;
-      if (!_0xbae77e) {
-        return;
-      }
-      _0x2cb4e7 = new _0xbae77e();
-      _0x2a892c = _0x2cb4e7.createGain();
-      _0x2a892c.gain.value = 0.55;
-      _0x2a892c.connect(_0x2cb4e7.destination);
-      _0x2e1650 = _0x368116 = _0x3bd8f5 = _0x2cb4e7.currentTime + 0.2;
-      _0x4bdee9 = setInterval(_0x31250d, 250);
-      _0x31250d();
+    if (!songEl) {
+      songEl = new Audio("song.mp3");
+      songEl.loop = true;
+      songEl.preload = "auto";
+      songEl.volume = 0.85;
     }
-    _0x2cb4e7.resume();
+    var pr = songEl.play();
+    if (pr && pr.catch) {
+      pr.catch(function () {});
+    }
     _0x4c6187 = true;
     _0x19cd8e("#mu").style.opacity = 1;
   }
   function _0x1672c0() {
-    if (_0x2cb4e7) {
-      _0x2cb4e7.suspend();
+    if (songEl) {
+      songEl.pause();
     }
     _0x4c6187 = false;
     _0x19cd8e("#mu").style.opacity = 0.45;
