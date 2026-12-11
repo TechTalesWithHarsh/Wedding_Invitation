@@ -31,13 +31,13 @@
     bride: {
       h: "Bride’s Family",
       n: "Ayushmati ATIPRIYA",
-      l: [["Granddaughter of", "Late Smt. Bhula Devi<br>&amp; Late Shri Mohan Prasad Singh"], ["Granddaughter of", "Smt. Savitri Devi<br>&amp; Late Shri Brahamdeo Prasad Singh"], ["Daughter of", "Smt. Renu Devi<br>&amp; Subedar Major Hajari Prasad Singh (Retd.)<br>Corps of Signals (Army)"]],
+      l: [["Granddaughter of", "Late Smt. Bhula Devi<br>&amp; Late Shri Mohan Prasad Singh"], ["Granddaughter of", "Smt. Savitri Devi<br>&amp; Late Shri Brahamdeo Prasad Singh"], ["Daughter of", "Smt. Renu Devi<br>&amp; Subedar Majar Hajari Prasad Singh (Retd.)<br>Corps of Signals (Army)"]],
       a: "Renu Niwas<br>Village - Khijri (Sirkhatoli)<br>P.O. &amp; P.S. Namkum<br>District Ranchi (Jharkhand)"
     },
     groom: {
       h: "Groom’s Family",
       n: "Chiranjeevi Ved Prakash",
-      l: [["Grandson of", "Late Smt. Shuvkiya Devi<br>&amp; Late Shri Chetan Mahto"], ["Grandson of", "Smt. Pako Devi<br>&amp; Shri Ishwari Mahto (Retd.)"], ["Son of", "Smt. Baijanti Devi<br>&amp; Shri Dhureshwar Ram Dangi"]],
+      l: [["Grandson of", "Late Smt. Shuvkiya Devi<br>&amp; Late Shri Chetan Mahto"], ["Grandson of", "Smt. Pako Devi<br>&amp; Shri Ishwari Mahto"], ["Son of", "Smt. Baijanti Devi<br>&amp; Shri Dhureshwar Ram Dangi"]],
       a: "Village, P.O. &amp; P.S. Ramgarh<br>District Ramgarh (Jharkhand)<br>Gola Road, Ramgarh Cantt, Bangali Tola<br>Near Manjhli Kali Mandir"
     }
   };
@@ -96,7 +96,7 @@
   var songEl;
   function _0x559c5f() {
     if (!songEl) {
-      songEl = new Audio("song.mp3");
+      songEl = new Audio("song1.mp3");
       songEl.loop = true;
       songEl.preload = "auto";
       songEl.volume = 0.85;
