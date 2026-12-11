@@ -37,7 +37,7 @@
     groom: {
       h: "Groom’s Family",
       n: "Chiranjeevi Ved Prakash",
-      l: [["Grandson of", "Late Smt. Shuvkiya Devi<br>&amp; Late Shri Chetan Mahto"], ["Grandson of", "Smt. Pako Devi<br>&amp; Shri Ishwari Mahto"], ["Son of", "Smt. Baijanti Devi<br>&amp; Shri Dhureshwar Ram Dangi"]],
+      l: [["Grandson of", "Late Smt. Shuvkiya Devi<br>&amp; Late Shri Chetan Mahto"], ["Grandson of", "Smt. Pako Devi<br>&amp; Shri Ishwari Mahto (Retd.)"], ["Son of", "Smt. Baijanti Devi<br>&amp; Shri Dhureshwar Ram Dangi"]],
       a: "Village, P.O. &amp; P.S. Ramgarh<br>District Ramgarh (Jharkhand)<br>Gola Road, Ramgarh Cantt, Bangali Tola<br>Near Manjhli Kali Mandir"
     }
   };
