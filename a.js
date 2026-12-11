@@ -31,7 +31,7 @@
     bride: {
       h: "Bride’s Family",
       n: "Ayushmati ATIPRIYA",
-      l: [["Granddaughter of", "Late Smt. Bhula Devi<br>&amp; Late Shri Mohan Prasad Singh"], ["Granddaughter of", "Smt. Savitri Devi<br>&amp; Late Shri Brahamdeo Prasad Singh"], ["Daughter of", "Smt. Renu Devi<br>&amp; Subedar Majar Hajari Prasad Singh (Retd.)<br>Corps of Signals (Army)"]],
+      l: [["Granddaughter of", "Late Smt. Bhula Devi<br>&amp; Late Shri Mohan Prasad Singh"], ["Granddaughter of", "Smt. Savitri Devi<br>&amp; Late Shri Brahamdeo Prasad Singh"], ["Daughter of", "Smt. Renu Devi<br>&amp; Subedar Major Hajari Prasad Singh (Retd.)<br>Corps of Signals (Army)"]],
       a: "Renu Niwas<br>Village - Khijri (Sirkhatoli)<br>P.O. &amp; P.S. Namkum<br>District Ranchi (Jharkhand)"
     },
     groom: {
